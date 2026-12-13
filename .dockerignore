@@ -1,0 +1,10 @@
+.git
+.gitignore
+.dockerignore
+.env
+.env.*
+Dockerfile
+render.yaml
+README.md
+**/LEEME.md
+**/LEEME.txt
