@@ -1,0 +1,47 @@
+PORTAFOLIO - Juan Magdiel Quiñones Limón
+=========================================
+
+Ahora el portafolio es PHP + MySQL y está unido a SistemasRoles
+(misma base de datos "ep1_usuarios" y misma sesión).
+
+CÓMO ABRIRLO
+1. Copia las carpetas "portafolio" y "SistemasRoles" a C:\laragon\www\ (una junto a la otra).
+2. En Laragon: Iniciar todo.
+3. Ejecuta SistemasRoles\database.sql en HeidiSQL (crea la base y las cuentas de prueba).
+4. Abre http://localhost/portafolio
+   (ya no funciona abriendo el archivo con doble clic: necesita Apache y PHP).
+
+QUÉ HACE
+- Registro e inicio de sesión reales (PHP/registro.php y PHP/login.php).
+  Las contraseñas se guardan cifradas con bcrypt. Las cuentas nuevas son "usuario".
+- Sin sesión: el CV y las descargas salen con candado y mandan al login.
+- Con sesión: se ve el CV (con botón Descargar) y se descargan los proyectos.
+- Si entra el administrador, aparece el botón "Ver panel de control del administrador".
+- Los PDF están en la carpeta Archivos/, que tiene un .htaccess que bloquea abrirlos
+  directo. Solo se entregan por PHP/descargar.php, que revisa la sesión.
+
+ARCHIVOS
+index.php             Página principal
+PHP/datos.php         TUS DATOS (correo, teléfono, escuela, mapa, redes)
+PHP/archivos.php      Lista de PDF que se pueden descargar
+PHP/conexion.php      Conexión a la base (la misma de SistemasRoles)
+PHP/sesion.php        Sesión compartida, token CSRF y usuario actual
+PHP/login.php         Iniciar sesión
+PHP/registro.php      Crear cuenta
+PHP/logout.php        Cerrar sesión
+PHP/descargar.php     Entrega los PDF solo con sesión
+PHP/footer.php        Pie de página (se usa en las 3 páginas)
+PHP/redes.php         Iconos de redes sociales
+JS/password-toggle.js Botón para ver la contraseña
+JS/cv.js              Ventana del CV
+
+PENDIENTE POR PERSONALIZAR
+1. PHP/datos.php: ahí están tu teléfono, escuela y cuatrimestre; cámbialos ahí si algo cambia
+   (si un dato está vacío, simplemente no se muestra).
+2. Pon los PDF de tus proyectos en Archivos/ con estos nombres exactos:
+     FundamentosDeProgramacion.pdf
+     BasesDeDatos.pdf
+     AplicacionesWeb.pdf
+     CalidadDeSoftware.pdf
+   Mientras un PDF no esté, su tarjeta dice "Próximamente"; al ponerlo aparece "Descargar".
+3. Colores: se cambian en CSS/style.css, bloque :root

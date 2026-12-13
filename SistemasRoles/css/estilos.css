@@ -1,0 +1,75 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 "Segoe UI", system-ui, sans-serif; color: #1c2b33; background: #eef2f3; }
+h1 { font-size: 1.5rem; line-height: 1.2; margin: 0 0 1rem; }
+small { color: #55666f; }
+form { margin: 0; }
+
+.centrado { min-height: 100vh; display: grid; place-items: center; padding: 1rem; }
+.contenido { max-width: 1060px; margin: 0 auto; padding: 2rem 1rem; }
+.tarjeta { background: #fff; border: 1px solid #d5dde0; border-radius: 8px; padding: 1.75rem; }
+.angosta { width: 100%; max-width: 420px; }
+.contenido .angosta { max-width: 520px; margin: 0 auto; }
+.codigo { margin: 0; font-size: 3rem; font-weight: 700; line-height: 1; color: #b3261e; }
+
+.barra { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1rem; padding: .9rem 1.5rem; background: #12485a; color: #fff; }
+.barra nav { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; }
+.barra a, .enlace { color: #fff; font: inherit; text-decoration: none; background: none; border: 0; padding: 0; cursor: pointer; }
+.barra a:hover, .enlace:hover { text-decoration: underline; }
+.cabecera { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem; margin-bottom: 1rem; }
+.cabecera h1 { margin: 0; }
+
+label { display: block; margin: 1rem 0 .3rem; font-weight: 600; }
+input, select { width: 100%; padding: .6rem .7rem; font: inherit; color: inherit; background: #fff; border: 1px solid #93a3aa; border-radius: 6px; }
+select:disabled { background: #eef2f3; color: #55666f; }
+:focus-visible { outline: 3px solid #e0992b; outline-offset: 2px; }
+
+.boton { display: inline-block; padding: .55rem 1rem; font: inherit; font-weight: 600; color: #fff; background: #12627a; border: 1px solid #12627a; border-radius: 6px; text-decoration: none; cursor: pointer; }
+.boton:hover { background: #0d4c5f; }
+.boton.claro { color: #12485a; background: #fff; border-color: #93a3aa; }
+.boton.claro:hover { background: #eef2f3; }
+.boton.peligro { color: #b3261e; background: #fff; border-color: #d99b97; }
+.boton.peligro:hover { color: #fff; background: #b3261e; }
+.boton.ancho { width: 100%; margin-top: 1.5rem; }
+.acciones { white-space: nowrap; }
+.acciones form { display: inline-block; }
+.acciones.pie { margin-top: 1.5rem; }
+
+.aviso { margin: 0 0 1rem; padding: .7rem 1rem; border-radius: 6px; }
+.aviso.error { color: #8c1d18; background: #fbe9e7; }
+.aviso.exito { color: #14532d; background: #e3f4e8; }
+
+.tabla { padding: 0; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .75rem 1rem; text-align: left; border-bottom: 1px solid #e3e9eb; }
+th { font-size: .9rem; color: #55666f; }
+tr:last-child td { border-bottom: 0; }
+
+.interruptor { display: inline-flex; align-items: center; gap: .5rem; font: inherit; color: inherit; background: none; border: 0; padding: .2rem; cursor: pointer; }
+.interruptor:disabled { opacity: .55; cursor: not-allowed; }
+.riel { position: relative; width: 40px; height: 22px; border-radius: 11px; background: #87969d; }
+.riel::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; }
+.encendido .riel { background: #23814a; }
+.encendido .riel::after { left: 21px; }
+
+dl { display: grid; grid-template-columns: auto 1fr; gap: .5rem 1.5rem; margin: 0; }
+dt { color: #55666f; }
+dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+
+/* Campo de contraseña con botón Mostrar/Ocultar */
+.campo-password { display: flex; gap: .5rem; }
+.campo-password input { flex: 1; min-width: 0; }
+.campo-password .boton { flex-shrink: 0; }
+
+/* Lista para cambiar el rol desde la tabla */
+.selector-rol { width: auto; min-width: 9.5rem; padding: .35rem .5rem; }
+
+/* Paginación de la tabla */
+.paginacion { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: 1rem; }
+.total { margin: .75rem 0 0; font-size: .9rem; color: #55666f; }
+
+/* Enlaces de abajo del login */
+.pie-login { margin: 1.25rem 0 0; text-align: center; line-height: 1.9; }
+.pie-login a { color: #12627a; font-weight: 600; }
+
+/* Botones de la página de error uno junto al otro */
+.tarjeta .boton + .boton { margin-left: .5rem; }

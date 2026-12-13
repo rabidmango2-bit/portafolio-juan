@@ -1,0 +1,23 @@
+# Blueprint de Render: describe el servicio web para crearlo con un clic.
+# Las variables con "sync: false" NO se guardan aquí: Render las pide al crear el servicio.
+services:
+  - type: web
+    name: portafolio-juan-magdiel
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /portafolio/index.php
+    autoDeploy: true
+    envVars:
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "4000"
+      - key: DB_NAME
+        value: ep1_usuarios
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false
+      - key: DB_SSL
+        value: "true"
