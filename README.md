@@ -2,7 +2,7 @@
 
 Portafolio personal con conexión a base de datos. Los visitantes pueden **registrarse e iniciar sesión** para ver el CV y descargar los proyectos, y el **administrador** gestiona a los usuarios desde un panel con roles.
 
-**Sitio publicado:** https://TU-SERVICIO.onrender.com  <!-- cambia esta línea por tu URL de Render -->
+**Sitio publicado:** https://portafolio-juan-2jj0.onrender.com
 
 ## Tecnologías (stack)
 
