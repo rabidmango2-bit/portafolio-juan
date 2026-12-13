@@ -1,0 +1,5 @@
+# No mostrar listados de carpetas ni permitir descargar el SQL o la guía
+Options -Indexes
+<FilesMatch "\.(sql|md)$">
+    Require all denied
+</FilesMatch>
